@@ -1,0 +1,37 @@
+{
+  "projectId": "3KWlG3KIUhk3dcGCOk1Q",
+  "scenarioId": "Gc8BxZxGDe1HRSTcgQuv",
+  "metal": "copper",
+  "route": "cu_primary_global",
+  "stage": "full_chain",
+  "functionalUnit_kg": 1000,
+  "inputs": {
+    "mining": {
+      "ore_input_kg": 200000,
+      "ore_grade_percent": 0.8,
+      "process_recovery": null,
+      "electricity_kWh": 5000,
+      "fuel_diesel_L": null,
+      "freshwater_m3": 100,
+      "process_water_m3": 500,
+      "auxiliary_materials_kg": null,
+      "transport_road_tkm": 1000
+    },
+    "extraction": {
+      "ore_input_kg": 150000,
+      "fraction_metal": 0.012,
+      "reduction_efficiency": 0.95,
+      "electricity_kWh": null,
+      "fuel_coal_kg": 2000,
+      "fuel_naturalGas_MJ": 5000,
+      "anode_carbon_kg": null
+    },
+    "manufacturing": {
+      "metal_input_kg": 1000,
+      "process_yield": 0.98,
+      "electricity_kWh": null,
+      "fuel_naturalGas_MJ": 800,
+      "lubricants_kg": 10
+    }
+  }
+}

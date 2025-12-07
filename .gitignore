@@ -1,0 +1,33 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+.env/
+ENV/
+env/
+
+# Jupyter and VS Code
+.ipynb_checkpoints
+.vscode/
+
+# Datasets and large files
+datasets/
+*.csv
+*.xlsx
+
+# Model files if already uploaded as releases
+models/*.joblib
+
+# Render build files
+*.tar.gz
+*.zip
+*.bak
+
+# System files
+.DS_Store
+Thumbs.db
